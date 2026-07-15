@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">maccy-export</title>
+  <desc id="description">Maccy 이미지 기록을 읽기 전용으로 추출하고 PNG로 변환한 뒤 Finder에서 바로 사용하는 도구</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#111827" />
+      <stop offset="0.55" stop-color="#172554" />
+      <stop offset="1" stop-color="#0F3D3E" />
+    </linearGradient>
+    <linearGradient id="accent" x1="70" y1="64" x2="154" y2="168" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9" />
+      <stop offset="1" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#background)" />
+  <circle cx="1110" cy="16" r="132" fill="#67E8F9" opacity="0.06" />
+  <circle cx="1040" cy="320" r="160" fill="#34D399" opacity="0.05" />
+
+  <rect x="70" y="66" width="88" height="104" rx="15" fill="#0B1220" stroke="url(#accent)" stroke-width="4" />
+  <rect x="92" y="54" width="44" height="24" rx="10" fill="#172554" stroke="#67E8F9" stroke-width="4" />
+  <path d="M91 113L108 130L139 96" fill="none" stroke="#34D399" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+
+  <text x="190" y="112" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="72" font-weight="750" letter-spacing="-2">maccy-export</text>
+  <text x="192" y="158" fill="#CDE8EA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="500">Maccy 이미지 기록을 Finder 파일로, 한 번에.</text>
+
+  <rect x="70" y="222" width="320" height="64" rx="16" fill="#12243A" stroke="#3B7181" stroke-width="2" />
+  <text x="94" y="263" fill="#F0FDFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="650"><tspan fill="#67E8F9">01</tspan><tspan dx="14">읽기 전용 추출</tspan></text>
+
+  <path d="M402 254H423M416 246L424 254L416 262" fill="none" stroke="#67E8F9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+  <rect x="436" y="222" width="320" height="64" rx="16" fill="#12243A" stroke="#3B7181" stroke-width="2" />
+  <text x="460" y="263" fill="#F0FDFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="650"><tspan fill="#67E8F9">02</tspan><tspan dx="14">PNG 자동 변환</tspan></text>
+
+  <path d="M768 254H789M782 246L790 254L782 262" fill="none" stroke="#67E8F9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+  <rect x="802" y="222" width="328" height="64" rx="16" fill="#12243A" stroke="#3B7181" stroke-width="2" />
+  <text x="826" y="263" fill="#F0FDFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="650"><tspan fill="#34D399">03</tspan><tspan dx="14">Finder에서 바로 사용</tspan></text>
+</svg>
