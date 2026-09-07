@@ -2,6 +2,7 @@ import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import maccy_export
 
@@ -45,6 +46,23 @@ class MaccyExportTest(unittest.TestCase):
     def test_loads_only_images_in_copy_order(self):
         clips = maccy_export.load_image_clips(self.db)
         self.assertEqual([clip.content_id for clip in clips], [11, 10])
+
+    def test_database_connection_is_read_only(self):
+        uri = maccy_export.sqlite_readonly_uri(self.db)
+        with sqlite3.connect(uri, uri=True) as connection:
+            with self.assertRaises(sqlite3.OperationalError):
+                connection.execute(
+                    "INSERT INTO ZHISTORYITEM VALUES (?, ?)", (4, 400.0)
+                )
+
+    def test_load_uses_read_only_uri_connection(self):
+        connect = sqlite3.connect
+        with mock.patch.object(maccy_export.sqlite3, "connect", wraps=connect) as patched:
+            maccy_export.load_image_clips(self.db)
+
+        patched.assert_called_once_with(
+            maccy_export.sqlite_readonly_uri(self.db), uri=True
+        )
 
     def test_exports_supported_files(self):
         clips = maccy_export.load_image_clips(self.db)
