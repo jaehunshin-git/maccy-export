@@ -1,3 +1,10 @@
+<!--
+  SPDX-FileCopyrightText: 2026 jaehunshin
+  SPDX-License-Identifier: MIT
+
+  maccy-export를 위해 제작한 일반 벡터 배너입니다.
+  Maccy 공식 로고, 앱 아이콘 또는 제3자 이미지 자산을 포함하지 않습니다.
+-->
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
   <title id="title">maccy-export</title>
   <desc id="description">Maccy 이미지 기록을 읽기 전용으로 추출하고 PNG로 변환한 뒤 Finder에서 바로 사용하는 도구</desc>
